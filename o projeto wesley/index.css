@@ -1,0 +1,227 @@
+body, html {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    background: url('capa fundo.png');
+    background-size: cover;
+    }
+
+
+    body {
+    background-image: url('capa fundo.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100px;
+    margin: 0;
+}
+
+    h1 {
+      text-align: center;
+      font-style: italic;
+      font-family: Arial, sans-serif;
+      font-weight: bolder;
+      color: rgba(223, 190, 159, 0.973);
+      margin-top: 70px;
+    }
+
+    .retangulo-preto1 {
+      width: 99%;
+      height: 50px;
+      position: fixed;
+      top: 3px;
+      left: 5px;
+      background-color: black;
+      margin: 0 auto;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgb(0, 0, 0);
+      z-index: 1000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .menu {
+      width: 100%;
+      text-align: center;
+    }
+
+    .menu ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      margin: 0;
+      padding: 0;
+    }
+
+    .menu a {
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    .menu a:hover {
+      text-decoration: underline;
+      color: rgb(252, 252, 252);
+    }
+
+    .retangulo-preto2 {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      height: 40px;
+      background-color: black;
+      border-radius: 10px 10px 0 0;
+      box-shadow: 0 -4px 8px rgb(0, 0, 0);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      z-index: 999;
+    }
+
+    .rodape-menu ul {
+      list-style: none;
+      display: flex;
+      gap: 30px;
+      margin: 0;
+      padding: 0;
+    }
+
+    .rodape-menu a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    .rodape-menu a:hover {
+      color: rgb(248, 248, 248);
+      text-decoration: underline;
+    }
+
+    .livros {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      padding: 20px;
+      margin-top: 20px;
+    }
+
+    .livro {
+      background: transparent;
+      backdrop-filter: blur(5px);
+      color: white;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(239, 240, 240, 0.3);
+      width: 200px;
+      text-align: center;
+      padding: 15px;
+    }
+
+    .livro img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+
+    .livro h3 {
+      margin: 10px 0;
+      font-size: 18px;
+    }
+
+    .livro button {
+      background-color: #4caf50;
+      color: white;
+      border: none;
+      padding: 10px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .livro button:hover {
+      background-color: #45a049;
+    }
+
+    /* Redes sociais fixas no canto esquerdo */
+    .redes-sociais {
+      position: fixed;
+      top: 200px; 
+      left: 0px;
+      z-index: 1;
+      background: transparent; 
+      padding: 10px; /* Ajuste o padding conforme necessário */
+      border-radius: 8px;
+      color: white;
+      right: 20px;
+    }
+
+    .redes-sociais h5 {
+      margin: 0 0 8px 0;
+      font-size: 0px;
+      color: white;
+    }
+
+    .redes-sociais a {
+      display: block;
+      color: white;
+      text-decoration: none;
+      margin-bottom: 5px; /* Ajuste o espaçamento entre os links */ 
+      transition: color 0.3s;
+    }
+
+    .redes-sociais a:hover { 
+      color: #ffd700;
+      text-decoration: underline;
+    }
+
+    .redes-sociais-icons {
+  position: fixed;
+  top: 200px;
+  right: 1200px; 
+  display: flex;
+  flex-direction: column; /* Fica um embaixo do outro. Troque por 'row' se quiser na horizontal */
+  gap: 10px;
+  z-index: 999;
+}
+
+.redes-sociais-icons a {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: transparent;
+  border-radius: 50%;
+  box-shadow: 0 0 5px rgba(0,0,0,0.2);
+  overflow: hidden; /* Para garantir que a imagem não saia do círculo */
+}
+
+.redes-sociais-icons img {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}
+
+    @media (max-width: 768px) {
+  .social-icons {
+    top: 5px;
+    gap: 8px; /* Ajuste o gap para dispositivos menores */
+    left: 10px;
+    gap: 8px;
+  }
+
+  .redes-sociais-icons a {
+    width: 35px;
+    height: 35px;
+  }
+
+  .redes-sociais-icons img {
+    width: 20px;
+    height: 20px;
+  }
+}
